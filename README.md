@@ -30,6 +30,8 @@ This reduces accidents; it is not a sandbox. A command you run can still print a
 
 ## Test
 
+Run the test suite from the repository root. The tests use temporary fixtures, so you can run them without configuring a credentials file.
+
 ```
 python -m unittest discover -s tests
 ```
